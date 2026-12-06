@@ -71,6 +71,7 @@ Tools and platforms for using stablecoins in real-world transactions.
 - [BitPay](https://bitpay.com/) — Payment processor supporting stablecoin transactions and cards.
 - [MoonPay](https://www.moonpay.com/) — On-ramp and off-ramp infrastructure for fiat and crypto.
 - [Ramp](https://ramp.network/) — Payment infrastructure connecting fiat and stablecoins.
+- [USDT Pay Button](https://gh.baival.xx.kg/nimaai1528/usdt-pay-button) — Lightweight, MIT-licensed USDT (TRC20) checkout with serverless on-chain verification.
 
 ## Analytics & Data
 
