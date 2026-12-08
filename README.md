@@ -60,6 +60,7 @@ Core platforms and services enabling issuance, custody, and integration.
 - [Paxos](https://paxos.com/) — Regulated blockchain infrastructure for stablecoins and tokenization.
 - [Fireblocks](https://www.fireblocks.com/) — Digital asset custody and transfer infrastructure.
 - [BitGo](https://www.bitgo.com/) — Custody, wallet, and financial services infrastructure.
+- [TronixRent](https://tronix.rent/) — Compares estimated TRX burn with Energy and Bandwidth rental quotes for USDT (TRC-20) transfers on TRON.
 - [Wyre](https://www.sendwyre.com/) — Fiat-to-crypto infrastructure and payment APIs.
 
 ## Payments & Integrations
