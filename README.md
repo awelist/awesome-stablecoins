@@ -71,6 +71,7 @@ Tools and platforms for using stablecoins in real-world transactions.
 - [BitPay](https://bitpay.com/) — Payment processor supporting stablecoin transactions and cards.
 - [MoonPay](https://www.moonpay.com/) — On-ramp and off-ramp infrastructure for fiat and crypto.
 - [Ramp](https://ramp.network/) — Payment infrastructure connecting fiat and stablecoins.
+- [IMBA Wallet](https://imbawallet.com/) — Multi-chain USDT (TRC-20/TON), TON, and BTC wallet issuing 3-D Secure virtual Visa/Mastercard cards (Apple Pay & Google Pay), 150+ country travel eSIMs, ~20,000 gift cards, and MIT-licensed prepaid Agent MCP/OpenAPI.
 
 ## Analytics & Data
 
