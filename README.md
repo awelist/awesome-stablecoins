@@ -83,6 +83,7 @@ Platforms for tracking stablecoin supply, flows, and market behavior.
 - [CoinGecko](https://www.coingecko.com/) — Market data and stablecoin tracking.
 - [Sharpe Stablecoins](https://www.sharpe.ai/stablecoins) — Stablecoin analytics for market cap, peg deviation, supply by chain, mechanisms, and yield views.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
+- [Stable or Gone](https://www.stableorgone.com/) — Historical registry of 146 stablecoins tracking lifecycle changes, depegs, wind-downs and regulatory events with source-backed records.
 
 ## Regulation & Compliance
 
