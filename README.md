@@ -69,6 +69,7 @@ Tools and platforms for using stablecoins in real-world transactions.
 - [Stripe Crypto](https://stripe.com/crypto) — Payment infrastructure supporting stablecoin transactions.
 - [Coinbase Commerce](https://commerce.coinbase.com/) — Merchant platform for accepting crypto and stablecoins.
 - [BitPay](https://bitpay.com/) — Payment processor supporting stablecoin transactions and cards.
+- [Bitpont Native USDC](https://www.bitpont.com/bridge/usdc/) — Transfers native USDC between Ethereum, Base, and Arbitrum using Circle CCTP and tracks the burn, attestation, and mint.
 - [MoonPay](https://www.moonpay.com/) — On-ramp and off-ramp infrastructure for fiat and crypto.
 - [Ramp](https://ramp.network/) — Payment infrastructure connecting fiat and stablecoins.
 
