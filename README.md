@@ -83,6 +83,7 @@ Platforms for tracking stablecoin supply, flows, and market behavior.
 - [CoinGecko](https://www.coingecko.com/) — Market data and stablecoin tracking.
 - [Sharpe Stablecoins](https://www.sharpe.ai/stablecoins) — Stablecoin analytics for market cap, peg deviation, supply by chain, mechanisms, and yield views.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
+- [PautaDesk](https://pautadesk.xyz/p2p-premium/) — Daily USDT P2P premium data for Latin American markets, published as free CC BY JSON datasets with a documented method.
 
 ## Regulation & Compliance
 
