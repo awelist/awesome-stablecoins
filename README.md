@@ -90,6 +90,7 @@ Frameworks and resources related to stablecoin governance and oversight.
 
 - [MiCA (EU Regulation)](https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/markets-crypto-assets-regulation-mica_en) — European regulatory framework for crypto assets and stablecoins.
 - [New York DFS Stablecoin Guidance](https://www.dfs.ny.gov/) — Regulatory guidance for stablecoin issuers.
+- - [OCC Bulletin 2026-50 — GENIUS Act Regulations: Final Rule](https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html) — The U.S. Office of the Comptroller of the Currency's final rule implementing the GENIUS Act for payment stablecoin issuers, codified mainly in 12 CFR 15 and effective January 18, 2027, covering reserve assets, redemption, risk management, audits, custody, and applications.
 - [Financial Stability Board (FSB)](https://www.fsb.org/) — Global policy recommendations for stablecoins.
 - [Bank for International Settlements (BIS)](https://www.bis.org/) — Research and policy work on digital currencies.
 
