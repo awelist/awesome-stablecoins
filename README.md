@@ -71,6 +71,7 @@ Tools and platforms for using stablecoins in real-world transactions.
 - [BitPay](https://bitpay.com/) — Payment processor supporting stablecoin transactions and cards.
 - [MoonPay](https://www.moonpay.com/) — On-ramp and off-ramp infrastructure for fiat and crypto.
 - [Ramp](https://ramp.network/) — Payment infrastructure connecting fiat and stablecoins.
+- [SwapRoute Pay](https://botshelfvampire.com/swaproute-pay/?lang=en) — Non-custodial payment links, QR codes and website payment buttons on 14 chains. TRX is enabled. TON Pay and USDT TRC-20 Pay are paused. The payer signs in their own wallet. No account or KYC. 0.25% fee paid by the payer.
 
 ## Analytics & Data
 
