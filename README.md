@@ -66,6 +66,7 @@ Core platforms and services enabling issuance, custody, and integration.
 
 Tools and platforms for using stablecoins in real-world transactions.
 
+- [BaseSlip](https://cholab.kr/baseslip/en/) — Checks native USDC transfers on Base against an expected recipient and net amount, with CSV and JSON exports.
 - [Stripe Crypto](https://stripe.com/crypto) — Payment infrastructure supporting stablecoin transactions.
 - [Coinbase Commerce](https://commerce.coinbase.com/) — Merchant platform for accepting crypto and stablecoins.
 - [BitPay](https://bitpay.com/) — Payment processor supporting stablecoin transactions and cards.
