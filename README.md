@@ -102,6 +102,7 @@ Educational materials and research on stablecoin design and systems.
 - [The Block Research](https://www.theblock.co/research) — Research reports on stablecoins and markets.
 - [Messari](https://messari.io/) — Crypto research and analytics platform.
 - [Coin Metrics](https://coinmetrics.io/) — Data and research on blockchain and stablecoins.
+- [How to read a stablecoin attestation report](https://stablecoinsguide.com/blog/how-to-read-a-stablecoin-attestation-report/) - Explains what a stablecoin attestation or assurance report is and is not, the parts most reports share, and what to look for in each one.
 
 ## Related Awesome Lists
 
