@@ -66,6 +66,7 @@ Core platforms and services enabling issuance, custody, and integration.
 
 Tools and platforms for using stablecoins in real-world transactions.
 
+- [Base USDC check](https://github.com/langhun1/base-usdc-check) — Matches CSV payout records to native USDC transfers on Base and flags duplicate claims on the same event.
 - [Stripe Crypto](https://stripe.com/crypto) — Payment infrastructure supporting stablecoin transactions.
 - [Coinbase Commerce](https://commerce.coinbase.com/) — Merchant platform for accepting crypto and stablecoins.
 - [BitPay](https://bitpay.com/) — Payment processor supporting stablecoin transactions and cards.
