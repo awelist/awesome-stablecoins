@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1194959986.svg)](https://doi.org/10.5281/zenodo.19681633)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1194959986.svg)](https://doi.org/10.5281/zenodo.19681633)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of stablecoins, infrastructure, tools, and resources for understanding and building with price-stable digital assets across fiat-backed, crypto-backed, and algorithmic models.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -103,10 +103,10 @@ Educational materials and research on stablecoin design and systems.
 
 ## Related Awesome Lists
 
-- [Awesome Cryptocurrency](https://github.com/brandonhimpfen/awesome-cryptocurrency) — General resources and tools for cryptocurrency.
-- [Awesome DeFi](https://github.com/brandonhimpfen/awesome-defi) — Platforms and tools for decentralized finance.
-- [Awesome Payments](https://github.com/brandonhimpfen/awesome-payments) — Payment systems and financial infrastructure.
-- [Awesome Crypto Compliance](https://github.com/brandonhimpfen/awesome-crypto-compliance) — Regulatory and compliance tools.
+- [Awesome Cryptocurrency](https://github.com/awelist/awesome-cryptocurrency) — General resources and tools for cryptocurrency.
+- [Awesome DeFi](https://github.com/awelist/awesome-defi) — Platforms and tools for decentralized finance.
+- [Awesome Payments](https://github.com/awelist/awesome-payments) — Payment systems and financial infrastructure.
+- [Awesome Crypto Compliance](https://github.com/awelist/awesome-crypto-compliance) — Regulatory and compliance tools.
 
 ## Contribute
 
